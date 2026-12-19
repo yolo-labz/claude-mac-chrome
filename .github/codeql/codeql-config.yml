@@ -1,0 +1,5 @@
+name: claude-mac-chrome CodeQL config
+# tests/vendor holds a byte-verified third-party bundle (see tests/vendor/README.md).
+# Its findings are upstream's, and inline patches are forbidden by tests/VENDOR-POLICY.md.
+paths-ignore:
+  - tests/vendor
